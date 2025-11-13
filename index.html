@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shamir | Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+    <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet" />
+    <link rel="icon" href="https://cdn-icons-png.flaticon.com/512/847/847969.png" />
+    <script>
+        tailwind.config={
+            darkMode:'class'
+        }
+    </script>
+</head>
+<body class="bg-gray-50 text-gray-800 font-sans transition-colors duration-500 dark:bg-gray-900 dark:text-gray-100">
+    <!--NAVBAR-->
+    <header class="bg-white dark:bg-gray-800 shadow sticky top-0 z-50 transition-colors duration-500">
+        <nav class="max-w-5xl mx-auto flex justify-between items-center py-4 px-6">
+            <h1 class="text-2xl font-bold text-indigo-600 dark:text-indigo-400">Shamir</h1>
+            <ul class="flex space-x-6">
+                <li><a href="#about" class="hover:text-indigo-500">About</a></li>
+                <li><a href="#skills" class="hover:text-indigo-500">Skills</a></li>
+                <li><a href="#projects" class="hover:text-indigo-500">Projects</a></li>
+                <li><a href="#contact" class="hover:text-indigo-500">Contact</a></li>
+            </ul>
+            <button id="darkModeToggle" class="ml-6 bg-gray-200 dark:bg-gray 700 p-2 rounded-full">🌙</button>
+        </nav>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="text-center py-20 bg-gradient-to-b from-indigo-100 to-white dark: from-gray-800 dark:to-gray-900 transition-colors duration-500" data-aos="fade-up">
+        <img src="" alt="">
+        <h2 class="text-4xl font-bold mb-3">Hi, I'm Shamir👋</h2>
+        <p class="text-lg text-gray-600 dark:text-gray-300 max-w-xl mx-auto">Full Stack Python Developer who enjoys building web apps, automating workflows and exploring AI tools.</p>
+        <div class="mt-6 flex justify-center space-x-4">
+            <a href="https://github.com" target="_blank" class="bg-gray-800 text-white px-5 py-2 rounded-lg hover:bg-gray-900 transition">GitHub</a>
+            <a href="https://linkedin.com" target="_blank" class="bg-blue text-white px-5 py-2 rounded-lg hover:bg-blue-700 transition">LinkedIn</a>
+        </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="max-w-4xl mx-auto py-16 px-6">
+        <h3 class="text-3xl font-bold mb-4 text-indigo-600 dark:text-indigo-400">About Me</h3>
+        <p class="text-gray-700 dark:text-gray-300 leading-relaxed">
+            I'm a 27-year-old developer from India with strong computer skills and a passion for coding.
+            I specialize in <strong>Full Stack Python Development</strong> and enjoy creating functional, beautiful websites and apps.
+            When I'm not coding, I explore new tech or learn about digital business and productivity tools.
+        </p>
+    </section> 
+
+    <!-- Projects -->
+    <section id="projects" class="max-w-5xl mx-auto py-16 px-6" data-aos="fade-up">
+        
+            <h3 class="text-3xl font-bold mb-8 text-indigo-600 dark:text-indigo-400">Projects</h3>
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Project 1-->
+                <div class="bg-white dark:bg-gray-800 p-5 rounded-xl shadow hover:shadow-lg transition">
+                    <h4 class="font-bold text-xl mb-2">Blog App</h4>
+                    <p class="text-gray-600 dark:text-gray-300 text-sm">A Django-based blog with CRUD functionality and SQLite backend</p>
+                </div> 
+                <!-- Project 2 -->
+                <div class="bg-white dark:bg-gray-800 p-5 rounded-xl shadow hover:shadow-lg transition">
+                    <h4 class="font-bold text-xl mb-2">Weather App</h4>
+                    <p class="text-gray-600 dark:text-gray-300 text-sm">A simple weather dashboard using Python + API + Bootstrap UI</p>
+                </div> 
+                <!-- Project 3 -->
+                <div class="bg-white dark:bg-gray-800 p-5 rounded-xl shadow hover:shadow-lg transition">
+                    <h4 class="font-bold text-xl mb-2">Porfolio Website</h4>
+                    <p class="text-gray-600 dark:text-gray-300 text-sm">This very site! Built using Tailwind CSS and pure HTML.</p>
+                </div> 
+            </div>
+        
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="bg-gray-100 dark:bg-gray-800 py-16 transition-colors duration-500" data-aos="fade-up">
+        <div class="max-w-4xl mx-auto px-6">
+        <h3 class="text-3xl font-bold mb-8 text-indigo-600 dark:text-indigo-400">Skills</h3>
+        <div class="flex flex-wrap gap-3">
+            <span class="bg-indigo-100 dark:bg-indigo-900 text-indigo-700 dark:text-indigo-200 px-3 py-1 rounded-full">Python</span>
+            <span class="bg-indigo-100 dark:bg-indigo-900 text-indigo-700 dark:text-indigo-200 px-3 py-1 rounded-full">Django</span>
+            <span class="bg-indigo-100 dark:bg-indigo-900 text-indigo-700 dark:text-indigo-200 px-3 py-1 rounded-full">HTML</span>
+            <span class="bg-indigo-100 dark:bg-indigo-900 text-indigo-700 dark:text-indigo-200 px-3 py-1 rounded-full">CSS</span>
+            <span class="bg-indigo-100 dark:bg-indigo-900 text-indigo-700 dark:text-indigo-200 px-3 py-1 rounded-full">JavaScript</span>
+            <span class="bg-indigo-100 dark:bg-indigo-900 text-indigo-700 dark:text-indigo-200 px-3 py-1 rounded-full">SQLite</span>
+            <span class="bg-indigo-100 dark:bg-indigo-900 text-indigo-700 dark:text-indigo-200 px-3 py-1 rounded-full">Bootstrap/Tailwind</span>
+        </div>
+        </div>
+    </section> 
+
+    <!-- Contact -->
+    <section id="contact" class="bg-indigo-50 dark:bg-gray-800 py-16 transition-colors duration-500" data-aos="fade-up">
+        <div class="max-w-3xl mx-auto px-6 text-center">
+            <h3 class="text-3xl font-bold mb-4 text-indigo-600 dark:text-indigo-400">Contact</h3>
+            <p class="text-gray-700 dark:text-gray-300 mb-6">Let's connect - whether for collaboration, oppurtunities, or tech talk!</p>
+            <a href="mailto:ashamir20@gmail.com" class="bg-indigo-600 text-white px-6 py-3 rounded-lg hover:bg-indigo-700 transition">E-mail Me</a>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="text-center py-6 bg-gray-200 dark:bg-gray-900 text-gray-600 dark:text-indigo-400 text-sm">
+        &copy; Shamir. Built with ❤️ using Tailwind CSS.
+    </footer>
+    <script src="script.js"></script>
+    <script>
+        AOS.init({ duration: 1000, once:true});
+    </script>
+</body>
+</html>
